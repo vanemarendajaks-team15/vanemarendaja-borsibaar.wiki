@@ -33,14 +33,14 @@ The primary objectives of this test plan are to:
 
 - **Scope:** Individual functions and methods in both frontend and backend
 - **Backend:** Test Spring Boot route handlers, model methods and utility functions
-- **Frontend:** Test Next.js composables, store actions, mutations, getters and helper functions <- TÄPSUSTAMISEL
+- **Frontend:** Test Next.js composables and helper functions.
 - **Tools:** spring-boot-starter-test with Spring Boot test client (backend). Currently missing automated framework in frontend
 
 ### 2.2 Integration Testing
 
 - **Scope:** Interaction between components and modules
 - **Backend:** Test API endpoints + database integration (e.g., `/api/inventory` returning correct data from the database)
-- **Frontend:** Test FRONTEND STORE (UURIMISEL) store actions that make API calls and update state correctly
+- **Frontend:** Test frontend store actions that make API calls and update state correctly. State management is implemented using React Context API for UI state (e.g. sidebar visibility) and SWR for server data caching and synchronization. No external global state library is used
 - **Tools:** spring-boot-starter-test with Spring Boot test client (backend). Currently missing automated framework in frontend
 
 ### 2.3 System Testing
