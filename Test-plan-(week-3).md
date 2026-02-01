@@ -1,8 +1,8 @@
 TO DO (Remove after):
 
-* Testing objectives
-* Testing levels (e.g. unit, integration, system)
-* Test scope
+* Testing objectives - Margus
+* Testing levels (e.g. unit, integration, system) - Margus
+* Test scope - Margus
 * Test approach
 * Test environment
 * Entry and exit criteria
@@ -46,7 +46,7 @@ The primary objectives of this test plan are to:
 ### 2.3 System Testing
 
 - **Scope:** End-to-end testing of the full application stack
-- **Focus:** Full user workflows - registration, login, logout, browsing cocktails, selling drink, validate that price is increasing after selling, etc
+- **Focus:** Full user workflows - registration, login, logout, browsing cocktails, selling drink, validate that price is increasing after purchase, etc
 - **Tools:** No automated functions or tools at the moment
 
 ### 2.4 User Acceptance Testing (UAT)
@@ -56,3 +56,23 @@ The primary objectives of this test plan are to:
 
 -----
 
+## 3. Test Scope
+
+### In scope
+- User authentication and session management (login, logout, session persistence)
+- Products CRUD operations
+- Station CRUD operations
+- Inventory management CRUD operations
+- Price increasement after selling product
+- Cocktail categories CRUD operations
+- Changes in Organization's settings
+- Frontend-Backend API communication
+- Role-based access control and permissions (ADMIN vs regular user)
+- Docker containerization and deployment
+- Logging functionality (backend and frontend)
+
+### Out of scope
+- Performance/load testing
+- Security penetration testing
+- Third-party service integrations
+- Browser compatibility testing beyond Chrome and Firefox
