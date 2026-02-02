@@ -3,9 +3,9 @@ TO DO (Remove after):
 * Testing objectives - Margus
 * Testing levels (e.g. unit, integration, system) - Margus
 * Test scope - Margus
-* Test approach
-* Test environment
-* Entry and exit criteria
+* Test approach - Erik
+* Test environment - Erik
+* Entry and exit criteria - Erik
 * Roles and responsibilities
 * Risks and assumptions
 * Test deliverables
@@ -76,3 +76,83 @@ The primary objectives of this test plan are to:
 - Security penetration testing
 - Third-party service integrations
 - Browser compatibility testing beyond Chrome and Firefox
+
+## 4. Test Approach
+
+### Current state
+- **Backend (automated):** JUnit 5 + Mockito + Spring Boot Test. Tests live in `backend/src/test/java/com/borsibaar/` under `controller/`, `service/`, and `config/`. Run with `./mvnw test` (or `docker compose exec backend ./mvnw test` when using Docker). *(source: `backend/pom.xml`, `CLAUDE.md`)*
+- **Frontend (manual only):** No automated test setup yet (no Jest/RTL/Playwright/Cypress configuration). `package.json` contains scripts for `dev`, `build`, `start`, and `lint`. *(source: `frontend/package.json`)*
+
+### Strategy
+- **Unit tests:** Continue using JUnit 5 + Mockito for backend services and controller logic.
+- **Integration tests:** Controller tests use `@SpringBootTest` with MockMvc and mocked services (`@MockitoBean`); service tests are unit tests with mocked repositories (`@ExtendWith(MockitoExtension.class)`). H2 in-memory is configured for tests *(source: `backend/src/test/resources/application.properties`)*, but Liquibase is disabled and most tests do not exercise persistence. Testcontainers is not used.
+- **Smoke testing (manual):** After fixes and before merging, run a short checklist:
+  - login (OAuth2 flow as implemented)
+  - load dashboard
+  - open POS view
+  - create a sale
+  - confirm inventory updates / price behavior  
+  Backend smoke: `./mvnw test` passes.
+- **Regression testing:** Before each merge, run the full backend test suite (`./mvnw test`). For larger changes, repeat manual checks for Products, Bar Stations, Inventory, Sales, and Organization settings.
+- **E2E testing (proposed):** Add Playwright or Cypress for critical flows (login, POS sale, inventory add/adjust). Not yet in use.
+- **Defect reporting:** Log defects in GitHub Issues with severity (Blocker/Critical/Major/Minor), clear reproduction steps, expected vs actual result, and link the fixing PR.
+
+### Coverage focus
+- Authentication and authorization (OAuth2 login flow, JWT/session handling as implemented, role-based access)
+- Products, Categories, Inventory, Bar Stations, Sales
+- Organization settings (ADMIN-only actions/endpoints)
+- Organization-scoped data isolation (multi-tenant behavior)
+
+---
+
+## 5. Test Environment
+
+### Local setup
+- Copy `.sample.env` to `.env` and set values such as `POSTGRES_DB`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `JWT_SECRET`. *(source: `.sample.env`)*
+- Start services: `docker compose up` (postgres + backend). Start frontend separately: `cd frontend && npm run dev`. *(source: `docker-compose.yaml`, `README.md`)*
+
+### Component overview
+
+| Component | Tech | How to run | Notes |
+|---|---|---|---|
+| Database | PostgreSQL 17 | `docker compose up postgres` | Port 5432 *(source: `docker-compose.yaml`)* |
+| Backend | Spring Boot 3.5.5, Java 21 | `docker compose up backend` or `cd backend && ./mvnw spring-boot:run` | Port 8080 *(source: `docker-compose.yaml`)* |
+| Frontend | Next.js 15, React 19 | `cd frontend && npm run dev` | Port 3000 (Next.js default) *(source: `frontend/package.json`)* |
+| Backend tests | JUnit 5, Mockito, H2 | `cd backend && ./mvnw test` or `docker compose exec backend ./mvnw test` | H2 in-memory *(source: `backend/src/test/resources/application.properties`)*; Liquibase disabled for tests |
+| Frontend tests | TBD | TBD | No automated test framework configured yet *(source: `frontend/package.json`)* |
+
+### Database and test data
+- Development/production database is PostgreSQL 17.
+- Schema is managed with Liquibase (master changelog in `backend/src/main/resources/db/changelog/db.changelog-master.yaml`).
+- Seed data exists for categories/products/inventory (e.g., changeset `010-seed-bar-inventory`). *(source: `db.changelog-master.yaml` near `010-seed-bar-inventory`)*
+
+### Key API areas for testing
+- Auth/OAuth2 login flow (e.g., `/oauth2/**`, `/login/oauth2/code/**`, `/auth/login/success`)
+- Account: `/api/account`
+- Organizations: `/api/organizations` (including ADMIN-only actions) *(source: `SecurityConfig.java`)*
+- Products: `/api/products`
+- Categories: `/api/categories`
+- Inventory: `/api/inventory`
+- Bar Stations: `/api/bar-stations`
+- Sales: `/api/sales`
+- Users: `/api/users`
+
+---
+
+## 6. Entry and Exit Criteria
+
+### Entry criteria (before testing)
+- Environment configured: `.env` created from `.sample.env` and required variables set.
+- Services running: postgres and backend (and frontend for UI tests).
+- Backend builds successfully: `./mvnw clean package` passes.
+- Frontend builds successfully: `npm run build` passes.
+- Test data available: Liquibase migrations and seed data applied via normal startup.
+
+### Exit criteria (definition of done)
+- All backend automated tests pass: `./mvnw test` exits with code 0.
+- No critical or blocking issues found in manual smoke checklist (login, dashboard, POS, inventory/sales flow).
+- Frontend lint passes: `npm run lint` completes successfully (or the agreed frontend lint command used by the team).
+- Role-based access verified: ADMIN-only actions/endpoints behave correctly (e.g., organization updates).
+- No regressions in core flows: Products, Bar Stations, Inventory, Sales, Organization settings.
+- Known issues (if any) are documented in GitHub Issues with severity and workaround/next steps.
+
