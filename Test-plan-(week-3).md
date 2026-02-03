@@ -185,25 +185,40 @@ The primary objectives of this test plan are to:
 ## 8. Risk and assumptions
 
 ### Risks
-- 
+Risk - Mitigation
+- Insufficient test coverage - Enforce code coverage threshold in CI
+- OAuth2 provider issues - Use mock providers for testing
+- Environment instability - Use Docker for consistent environments
+- Test data quality issues - Maintain seed scripts and test fixtures
+- Time constraints for testing - Prioritize critical paths, automate repetitive tests
+- Lack of testing experience - Mentor guidance, knowledge sharing sessions
+- Database migration failures - Test migrations on copy of production data
+- Integration issues between frontend/backend - Early integration testing, contract testing
 
 ### Assumptions
-- 
+- Team members have basic knowledge of testing framework
+- Docker is available on all development machines
+- PostgresSQL database can be set up via Docker
+- OAuth2 providers (Google, GitHub) are accessible for testing
+- Sufficient time is allocated for testing in each sprint
+- Team follows Git workflow (featured branches, pull requests)
+- Automated tests run in CI pipeline before merging to main branch
 
 ---
 
 ## 9.  Test deliverables
 
-### Test artifacts
-  Deliverable           - Description                            - Owner       - Due date
-- Test plan             - this document - test lead              - test lead   - sprint 0
-- Test cases            - detailed test scenarios and steps      - test team   - per feature
-- Test scripts          - automated test code                    - developers  - per feature
-- Test data             - seed data, fixtures, test datasets     - test team   - per sprint
-- Test execution report - results of test runs                   - test team   - per sprint
-- Defects reports       - jira tickets with detailed defect info - everybody   - ongoing
-- code coverage report  - coverage metrics                       - CI pipeline - per build
-- Test summary report   - final test results and recommendations - test lead   - end of project
+### Test artifacts| 
+| Deliverable | Description | Owner | Due date |
+|---|---|---|---|
+| Test plan | This document - test lead | Test lead | Sprint 0
+| Test cases | Detailed test scenarios and steps | Test team | Per feature
+| Test scripts | Automated test code | Developers | Per feature
+| Test data | Seed data, fixtures, test datasets | Test team | Per sprint
+| Test execution report | Results of test runs | Test team | Per sprint
+| Defects reports | Jira tickets with detailed defect info | Everybody | Ongoing
+| code coverage report | Coverage metrics | CI pipeline | Per build
+| Test summary report | Final test results and recommendations | Test lead | End of project
 
 ### Testing metrics
 - Test coverage - Percentage of code covered by tests
