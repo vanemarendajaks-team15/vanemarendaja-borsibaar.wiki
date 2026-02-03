@@ -185,15 +185,16 @@ The primary objectives of this test plan are to:
 ## 8. Risk and assumptions
 
 ### Risks
-| Risk | Mitigation
-| Insufficient test coverage | Enforce code coverage threshold in CI
-| OAuth2 provider issues | Use mock providers for testing
-| Environment instability | Use Docker for consistent environments
-| Test data quality issues | Maintain seed scripts and test fixtures
-| Time constraints for testing | Prioritize critical paths, automate repetitive tests
-| Lack of testing experience | Mentor guidance, knowledge sharing sessions
-| Database migration failures | Test migrations on copy of production data
-| Integration issues between frontend/backend | Early integration testing, contract testing
+| Risk | Mitigation |
+|---|---|
+| Insufficient test coverage | Enforce code coverage threshold in CI |
+| OAuth2 provider issues | Use mock providers for testing |
+| Environment instability | Use Docker for consistent environments |
+| Test data quality issues | Maintain seed scripts and test fixtures |
+| Time constraints for testing | Prioritize critical paths, automate repetitive tests |
+| Lack of testing experience | Mentor guidance, knowledge sharing sessions |
+| Database migration failures | Test migrations on copy of production data |
+| Integration issues between frontend/backend | Early integration testing, contract testing |
 
 ### Assumptions
 - Team members have basic knowledge of testing framework
@@ -211,14 +212,14 @@ The primary objectives of this test plan are to:
 ### Test artifacts
 | Deliverable | Description | Owner | Due date |
 |---|---|---|---|
-| Test plan | This document - test lead | Test lead | Sprint 0
-| Test cases | Detailed test scenarios and steps | Test team | Per feature
-| Test scripts | Automated test code | Developers | Per feature
-| Test data | Seed data, fixtures, test datasets | Test team | Per sprint
-| Test execution report | Results of test runs | Test team | Per sprint
-| Defects reports | Jira tickets with detailed defect info | Everybody | Ongoing
-| code coverage report | Coverage metrics | CI pipeline | Per build
-| Test summary report | Final test results and recommendations | Test lead | End of project
+| Test plan | This document - test lead | Test lead | Sprint 0 |
+| Test cases | Detailed test scenarios and steps | Test team | Per feature |
+| Test scripts | Automated test code | Developers | Per feature |
+| Test data | Seed data, fixtures, test datasets | Test team | Per sprint |
+| Test execution report | Results of test runs | Test team | Per sprint|  
+| Defects reports | Jira tickets with detailed defect info | Everybody | Ongoing|
+| code coverage report | Coverage metrics | CI pipeline | Per build |
+| Test summary report | Final test results and recommendations | Test lead | End of project |
 
 ### Testing metrics
 - Test coverage - Percentage of code covered by tests
