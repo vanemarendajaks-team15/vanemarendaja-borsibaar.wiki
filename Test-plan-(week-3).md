@@ -156,6 +156,8 @@ The primary objectives of this test plan are to:
 - No regressions in core flows: Products, Bar Stations, Inventory, Sales, Organization settings.
 - Known issues (if any) are documented in GitHub Issues with severity and workaround/next steps.
 
+---
+
 ## 7. Roles and responsibilities
 
 ### Role - Responsibilities - Team member(s)
@@ -178,6 +180,8 @@ The primary objectives of this test plan are to:
 - Review critical test results
 - Approve test completion
 
+---
+
 ## 8. Risk and assumptions
 
 ### Risks
@@ -185,6 +189,8 @@ The primary objectives of this test plan are to:
 
 ### Assumptions
 - 
+
+---
 
 ## 9.  Test deliverables
 
