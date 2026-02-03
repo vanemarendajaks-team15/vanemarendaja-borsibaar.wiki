@@ -195,10 +195,18 @@ The primary objectives of this test plan are to:
 ## 9.  Test deliverables
 
 ### Test artifacts
-- 
+-
 
 ### Testing metrics
-- 
+- Test coverage - Percentage of code covered by tests
+- Test pass rate - Percentage of tests passing
+- Defect density - Number of defects per feature/module
+- Defects resolution time - Average time to fix defects
+- Test execution progress - Tests executed vs. planned
+- Automated vs manual tests - Ratio of automated to manual tests
 
 ### Reporting schedule
-- 
+- Daily - CI build status and test results
+- Weekly - Test execution progress, new defects found
+- Per sprint - Sprint test summary, coverage reports
+- End of project - Comprehensive test summary report
