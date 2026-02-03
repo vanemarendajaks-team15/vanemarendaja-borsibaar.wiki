@@ -195,7 +195,15 @@ The primary objectives of this test plan are to:
 ## 9.  Test deliverables
 
 ### Test artifacts
--
+  Deliverable           - Description                            - Owner       - Due date
+- Test plan             - this document - test lead              - test lead   - sprint 0
+- Test cases            - detailed test scenarios and steps      - test team   - per feature
+- Test scripts          - automated test code                    - developers  - per feature
+- Test data             - seed data, fixtures, test datasets     - test team   - per sprint
+- Test execution report - results of test runs                   - test team   - per sprint
+- Defects reports       - jira tickets with detailed defect info - everybody   - ongoing
+- code coverage report  - coverage metrics                       - CI pipeline - per build
+- Test summary report   - final test results and recommendations - test lead   - end of project
 
 ### Testing metrics
 - Test coverage - Percentage of code covered by tests
