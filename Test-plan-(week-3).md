@@ -6,9 +6,9 @@ TO DO (Remove after):
 * Test approach - Erik
 * Test environment - Erik
 * Entry and exit criteria - Erik
-* Roles and responsibilities
-* Risks and assumptions
-* Test deliverables
+* Roles and responsibilities - Karel
+* Risks and assumptions - Karel
+* Test deliverables - Karel
 ------------------------------------
 
 
@@ -156,3 +156,43 @@ The primary objectives of this test plan are to:
 - No regressions in core flows: Products, Bar Stations, Inventory, Sales, Organization settings.
 - Known issues (if any) are documented in GitHub Issues with severity and workaround/next steps.
 
+## 7. Roles and responsibilities
+
+### Role - Responsibilities - Team member(s)
+* Test lead - Overall test planning, coordination, reporting - ?
+* Backend tester - Backend unit/integration tests, API testing - ? 
+* Frontend tester - Frontend unit tests, E2E tests, UI testing - ?
+* Security tester - Security testing, vulnerability assessment - ?
+* Performance tester - Performance and load testing - ?
+
+### Developer responsibilities
+- Write unit tests for all new code
+- Fix defects assigned to them within agreed timelines
+- Support testers with technical queries
+- Participate in code reviews to catch defects early
+- Maintain test automation scripts
+
+### Mentor role
+- Review test plan and provide feedback
+- Guide to testing best practices
+- Review critical test results
+- Approve test completion
+
+## 8. Risk and assumptions
+
+### Risks
+- 
+
+### Assumptions
+- 
+
+## 9.  Test deliverables
+
+### Test artifacts
+- 
+
+### Testing metrics
+- 
+
+### Reporting schedule
+- 
