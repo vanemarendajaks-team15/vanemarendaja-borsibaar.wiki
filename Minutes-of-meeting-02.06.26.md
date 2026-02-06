@@ -1,0 +1,2 @@
+# Kohal:
+* Maidu, Margus, Karel
