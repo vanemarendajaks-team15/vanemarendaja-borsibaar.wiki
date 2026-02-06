@@ -1,2 +1,4 @@
-# Kohal:
-* Maidu, Margus, Karel
+## Participants
+Maidu, Margus, Karel
+
+# Adding Maidu to github and jira
