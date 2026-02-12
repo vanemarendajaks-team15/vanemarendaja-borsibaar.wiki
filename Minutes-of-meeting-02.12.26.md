@@ -26,4 +26,10 @@ Box over service
 
 ### Jira tickets
 Sharing tickets evenly between team members / some tickets need to be done together
-tickets 
+CANBAN - whoever has time assigns ticket to himself and does it
+
+### GitHub -> Jira
+Issu with linking Jira to GitHub, needs to be solved?
+
+### Lecture recording
+If needed recordings can be downloaded for future usage
