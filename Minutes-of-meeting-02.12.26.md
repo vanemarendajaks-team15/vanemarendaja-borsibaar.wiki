@@ -25,8 +25,8 @@ Internal traffic encryption not needed
 Box over service
 
 ### Jira tickets
-Sharing tickets evenly between team members / some tickets need to be done together
-CANBAN - whoever has time assigns ticket to himself and does it
+- Sharing tickets evenly between team members / some tickets need to be done together
+- KANBAN - whoever has time assigns ticket to himself and does it
 
 ### GitHub -> Jira
 Issu with linking Jira to GitHub, needs to be solved?
