@@ -1,5 +1,3 @@
-# Crypto Price Tracker
-
 ## Description
 The application allows users to track different crypto prices, view price changes over time, and save interesting coins to a personal watchlist.
 
