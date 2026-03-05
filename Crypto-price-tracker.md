@@ -3,8 +3,6 @@
 ## Description
 The application allows users to track different crypto prices, view price changes over time, and save interesting coins to a personal watchlist.
 
-⸻
-
 ## Main Features
 
 1. Stock Search
@@ -26,9 +24,7 @@ Users can add coins to their watchlist and see them in a single overview page.
 5. Price History Storage
 The backend can optionally store coin prices in a database to show statistics or trends later.
 
-⸻
-
-Technical Architecture
+## Technical Architecture
 
 Frontend (Vue)
 	•	Coin search interface
@@ -47,17 +43,13 @@ Database (PostgreSQL)
 	•	watchlist
 	•	stored price history (optional)
 
-⸻
-
 Example API Endpoints
 	•	GET /coin/{symbol} – returns current coin information
 	•	GET /coin/{symbol}/history – returns data for the price chart
 	•	POST /watchlist – adds a stock to the watchlist
 	•	GET /watchlist – returns the user’s watchlist
 
-⸻
-
-Possible Technologies
+## Possible Technologies
 
 Backend
 	•	Python
