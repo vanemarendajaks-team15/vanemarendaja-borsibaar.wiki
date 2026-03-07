@@ -25,35 +25,35 @@ The backend can optionally store coin prices in a database to show statistics or
 ## Technical Architecture
 
 Frontend (Vue)
-	•	Coin search interface
-	•	watchlist view
-	•	price charts
-	•	API requests to the backend
+* Coin search interface
+* watchlist view
+* price charts
+* API requests to the backend
 
 Backend (Python – e.g., FastAPI or Flask)
-	•	fetch coin data from an external API
-	•	process the data
-	•	store the user’s watchlist in the database
-	•	provide REST API endpoints
+* fetch coin data from an external API
+* process the data
+* store the user’s watchlist in the database
+* provide REST API endpoints
 
 Database (PostgreSQL)
-	•	users
-	•	watchlist
-	•	stored price history (optional)
+* users
+* watchlist
+* stored price history (optional)
 
 Example API Endpoints
-	•	GET /coin/{symbol} – returns current coin information
-	•	GET /coin/{symbol}/history – returns data for the price chart
-	•	POST /watchlist – adds a stock to the watchlist
-	•	GET /watchlist – returns the user’s watchlist
+* GET /coin/{symbol} – returns current coin information
+* GET /coin/{symbol}/history – returns data for the price chart
+* POST /watchlist – adds a stock to the watchlist
+* GET /watchlist – returns the user’s watchlist
 
 ## Possible Technologies
 
 Backend
-	•	Python
-	•	FastAPI or Flask
-	•	coin data API (e.g., CoinGecko or Coinmarketcap)
+* Python
+* FastAPI or Flask
+* coin data API (e.g., CoinGecko or Coinmarketcap)
 
 Frontend
-	•	Vue
-	•	Chart.js or ECharts for charts
+* Vue
+* Chart.js or ECharts for charts
