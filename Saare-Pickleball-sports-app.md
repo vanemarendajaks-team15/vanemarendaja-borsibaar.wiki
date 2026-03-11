@@ -35,7 +35,7 @@
 25. Store key admin actions for troubleshooting.
 
 ### Non-Functional Requirements
-1.Performance: live score updates visible within 1-2 seconds.
+1. Performance: live score updates visible within 1-2 seconds.
 2. Availability: stable during peak tournament traffic.
 3. Security: CSRF protection, input validation, secure auth/session handling.
 4. Maintainability: modular Laravel API + Vue components, clear API contracts.
