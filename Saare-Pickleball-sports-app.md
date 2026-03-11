@@ -26,13 +26,7 @@
 16. Single match detail view.
 17. Auto-refresh or websocket updates.
 18. Tournament branding support (name, logo, background).
-19. Data Import/Integration
-20. Import tournament/player/category data from collector JSON.
-21. Prevent duplicate records by external IDs.
-22. Validation and import error reporting.
-23. Audit and Logs
-24. Track who changed scores and when.
-25. Store key admin actions for troubleshooting.
+19. Import tournament/player/category data from collector JSON.
 
 ### Non-Functional Requirements
 1. Performance: live score updates visible within 1-2 seconds.
