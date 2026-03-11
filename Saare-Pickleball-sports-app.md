@@ -28,13 +28,6 @@
 18. Tournament branding support (name, logo, background).
 19. Import tournament/player/category data from collector JSON.
 
-### Non-Functional Requirements
-1. Performance: live score updates visible within 1-2 seconds.
-2. Security: CSRF protection, input validation, secure auth/session handling.
-3. Maintainability: modular Laravel API + Vue components, clear API contracts.
-4. Scalability: support additional tournaments without architecture changes.
-5. Backup: regular DB backups and recovery process.
-
 ### Technical Requirements
 1. Backend (Laravel)
 2. REST API for admin and public data.
