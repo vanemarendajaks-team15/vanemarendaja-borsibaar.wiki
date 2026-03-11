@@ -30,11 +30,10 @@
 
 ### Non-Functional Requirements
 1. Performance: live score updates visible within 1-2 seconds.
-2. Availability: stable during peak tournament traffic.
-3. Security: CSRF protection, input validation, secure auth/session handling.
-4. Maintainability: modular Laravel API + Vue components, clear API contracts.
-5. Scalability: support additional tournaments without architecture changes.
-6. Backup: regular DB backups and recovery process.
+2. Security: CSRF protection, input validation, secure auth/session handling.
+3. Maintainability: modular Laravel API + Vue components, clear API contracts.
+4. Scalability: support additional tournaments without architecture changes.
+5. Backup: regular DB backups and recovery process.
 
 ### Technical Requirements
 1. Backend (Laravel)
