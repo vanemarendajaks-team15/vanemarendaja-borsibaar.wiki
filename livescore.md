@@ -12,3 +12,4 @@
 ###
 * Api connection to database
 * docker container
+* figma view/prototype
